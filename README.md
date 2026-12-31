@@ -11,6 +11,7 @@ English | [简体中文](README.zh-CN.md) | [日本語](README.ja.md)
 ![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose%20M3-4285F4?logo=jetpackcompose&logoColor=white)
 ![Media3](https://img.shields.io/badge/Video-Media3%20ExoPlayer-FF6F00)
 ![OpenGL ES](https://img.shields.io/badge/Renderer-OpenGL%20ES%202.0-5586A4)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-blue)](LICENSE)
 
 </div>
 
@@ -156,3 +157,9 @@ Generated APKs:
 | `READ_MEDIA_IMAGES` / `READ_MEDIA_VIDEO` / `READ_MEDIA_VISUAL_USER_SELECTED` | Optional media access for device gallery compatibility |
 | `ACCESS_COARSE_LOCATION` / `ACCESS_FINE_LOCATION` / `ACCESS_BACKGROUND_LOCATION` | Optional — requested only if you create a location-based album rule |
 | `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS` | Optional settings shortcut to prevent OEM deep-sleep restrictions |
+
+---
+
+## License
+
+This project is licensed under the **MIT + No Capture License (MITNC-1.1)** (`SPDX-License-Identifier: LicenseRef-MITNC-1.1`, Source-Available). See [LICENSE](LICENSE) for the full text.

@@ -11,6 +11,7 @@
 ![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose%20M3-4285F4?logo=jetpackcompose&logoColor=white)
 ![Media3](https://img.shields.io/badge/Video-Media3%20ExoPlayer-FF6F00)
 ![OpenGL ES](https://img.shields.io/badge/Renderer-OpenGL%20ES%202.0-5586A4)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-blue)](LICENSE)
 
 </div>
 
@@ -155,3 +156,9 @@ $env:ANDROID_HOME = "$env:LOCALAPPDATA\Android\Sdk"
 | `READ_MEDIA_IMAGES` / `READ_MEDIA_VIDEO` / `READ_MEDIA_VISUAL_USER_SELECTED` | 可选，兼容读取设备图库媒体元数据 |
 | `ACCESS_COARSE_LOCATION` / `ACCESS_FINE_LOCATION` / `ACCESS_BACKGROUND_LOCATION` | 可选，仅在创建“地理位置规则”时申请 |
 | `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS` | 可选，提供一键跳转关闭厂商后台深度休眠限制的入口 |
+
+---
+
+## 许可协议
+
+本项目采用 **MIT + No Capture License (MITNC-1.1)**（`SPDX-License-Identifier: LicenseRef-MITNC-1.1`，源码可用协议）。完整条款请参阅 [LICENSE](LICENSE)。

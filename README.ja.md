@@ -11,6 +11,7 @@
 ![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose%20M3-4285F4?logo=jetpackcompose&logoColor=white)
 ![Media3](https://img.shields.io/badge/Video-Media3%20ExoPlayer-FF6F00)
 ![OpenGL ES](https://img.shields.io/badge/Renderer-OpenGL%20ES%202.0-5586A4)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-blue)](LICENSE)
 
 </div>
 
@@ -155,3 +156,9 @@ $env:ANDROID_HOME = "$env:LOCALAPPDATA\Android\Sdk"
 | `READ_MEDIA_IMAGES` / `READ_MEDIA_VIDEO` / `READ_MEDIA_VISUAL_USER_SELECTED` | 任意：ギャラリーメディア参照の互換性確保 |
 | `ACCESS_COARSE_LOCATION` / `ACCESS_FINE_LOCATION` / `ACCESS_BACKGROUND_LOCATION` | 任意：位置情報ルールを作成する場合のみ要求 |
 | `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS` | 任意：端末メーカー独自のバックグラウンド制限を解除するための設定ショートカット |
+
+---
+
+## ライセンス
+
+本プロジェクトは **MIT + No Capture License (MITNC-1.1)**（`SPDX-License-Identifier: LicenseRef-MITNC-1.1`、ソースアベイラブルライセンス）の下で公開されています。全文は [LICENSE](LICENSE) を参照してください。
