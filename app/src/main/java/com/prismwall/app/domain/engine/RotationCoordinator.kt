@@ -4,10 +4,12 @@ import android.Manifest
 import android.content.Context
 import android.content.pm.PackageManager
 import android.content.res.Configuration
+import android.hardware.display.DisplayManager
 import android.location.Location
 import android.location.LocationManager
 import android.net.Uri
 import android.os.SystemClock
+import android.view.Display
 import androidx.core.content.ContextCompat
 import com.prismwall.app.data.local.PlaybackHistoryEntity
 import com.prismwall.app.data.local.WallpaperItemEntity
@@ -103,6 +105,28 @@ class RotationCoordinator(
         }
     }
 
+    fun detectCurrentDisplayPosture(): ScreenPosture {
+        val dm = context.getSystemService(Context.DISPLAY_SERVICE) as? DisplayManager
+        val display = dm?.getDisplay(Display.DEFAULT_DISPLAY)
+        val mode = display?.mode
+        val w: Int
+        val h: Int
+        if (mode != null && mode.physicalWidth > 0 && mode.physicalHeight > 0) {
+            w = mode.physicalWidth
+            h = mode.physicalHeight
+        } else {
+            val metrics = context.resources.displayMetrics
+            w = metrics.widthPixels.coerceAtLeast(1)
+            h = metrics.heightPixels.coerceAtLeast(1)
+        }
+        val aspect = minOf(w, h).toFloat() / maxOf(w, h).toFloat().coerceAtLeast(1f)
+        return if (aspect >= 0.72f) {
+            ScreenPosture.EXPANDED_MAIN
+        } else {
+            ScreenPosture.COMPACT_COVER
+        }
+    }
+
     suspend fun hydrateCurrentState(): ActiveWallpaperSnapshot = mutex.withLock {
         val settings = repository.settings.getSettings()
         val coverSnap = hydratePostureLocked(ScreenPosture.COMPACT_COVER)
@@ -144,9 +168,10 @@ class RotationCoordinator(
 
     suspend fun nextWallpaper(
         reason: ChangeReason,
-        posture: ScreenPosture = currentPosture,
+        posture: ScreenPosture = detectCurrentDisplayPosture(),
         debounceMs: Long = 0L
     ): ActiveWallpaperSnapshot = mutex.withLock {
+        currentPosture = posture
         if (debounceMs > 0L) {
             val now = SystemClock.uptimeMillis()
             if (now - lastTriggerUptimeMs < debounceMs) {
@@ -176,7 +201,7 @@ class RotationCoordinator(
         )
     }
 
-    suspend fun previousWallpaper(posture: ScreenPosture = currentPosture): ActiveWallpaperSnapshot = mutex.withLock {
+    suspend fun previousWallpaper(posture: ScreenPosture = detectCurrentDisplayPosture()): ActiveWallpaperSnapshot = mutex.withLock {
         val settings = repository.settings.getSettings()
         val currentId = settings.itemIdFor(posture)
         val history = repository.historyDao.getRecent(30)
@@ -302,7 +327,7 @@ class RotationCoordinator(
     }
 
     suspend fun checkIntervalAndRotateIfDue(
-        posture: ScreenPosture = currentPosture
+        posture: ScreenPosture = detectCurrentDisplayPosture()
     ): Boolean = mutex.withLock {
         currentPosture = posture
         val settings = repository.settings.getSettings()
@@ -416,10 +441,12 @@ class RotationCoordinator(
             }
         }
 
+        val recentIds = repository.historyDao.getRecent(4).map { it.itemId }
         val selected = WallpaperSelector.selectNext(
             candidates = candidates,
             currentItemId = settings.itemIdFor(posture),
-            randomOrder = settings.randomOrder
+            randomOrder = settings.randomOrder,
+            recentItemIds = recentIds
         )
 
         if (selected == null) {

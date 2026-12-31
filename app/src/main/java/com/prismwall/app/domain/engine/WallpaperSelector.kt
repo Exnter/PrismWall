@@ -16,8 +16,10 @@ object WallpaperSelector {
 
     /**
      * Picks the next wallpaper from [candidates]:
-     * - When [randomOrder] is true: uses a least-recently-shown / play-count weighted bag
-     *   and guarantees never repeating [currentItemId] when >= 2 candidates exist.
+     * - When [randomOrder] is true: selects uniformly at random across all candidates,
+     *   guaranteeing no immediate repeat of [currentItemId] and avoiding the most recent
+     *   few items when the pool is large enough — without starving previously-played items
+     *   (such as videos) when newly added images have lower play counts.
      * - When [randomOrder] is false: selects the next item sequentially after [currentItemId],
      *   wrapping around to index 0.
      */
@@ -25,16 +27,23 @@ object WallpaperSelector {
         candidates: List<WallpaperItemEntity>,
         currentItemId: Long,
         randomOrder: Boolean,
+        recentItemIds: Collection<Long> = emptyList(),
         random: Random = Random.Default
     ): WallpaperItemEntity? {
         if (candidates.isEmpty()) return null
         if (candidates.size == 1) return candidates.first()
 
         return if (randomOrder) {
-            val pool = candidates.filter { it.id != currentItemId }
-            val minPlayCount = pool.minOf { it.playCount }
-            val freshPool = pool.filter { it.playCount == minPlayCount }
-            freshPool[random.nextInt(freshPool.size)]
+            val nonCurrent = candidates.filter { it.id != currentItemId }
+            val recentWindow = ((candidates.size - 2) / 3).coerceIn(0, 3)
+            val excluded = if (recentWindow > 0 && recentItemIds.isNotEmpty()) {
+                recentItemIds.take(recentWindow).toSet() + currentItemId
+            } else {
+                setOf(currentItemId)
+            }
+            val preferred = candidates.filter { it.id !in excluded }
+            val pool = if (preferred.isNotEmpty()) preferred else nonCurrent
+            pool[random.nextInt(pool.size)]
         } else {
             val currentIdx = candidates.indexOfFirst { it.id == currentItemId }
             val nextIdx = if (currentIdx < 0) 0 else (currentIdx + 1) % candidates.size

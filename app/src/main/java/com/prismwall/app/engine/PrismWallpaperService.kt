@@ -772,7 +772,14 @@ class PrismWallpaperService : WallpaperService() {
         }
 
         private fun detectPosture(): ScreenPosture {
-            val aspect = surfaceWidth.toFloat() / surfaceHeight.toFloat().coerceAtLeast(1f)
+            val metrics = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+                displayContext?.resources?.displayMetrics
+            } else {
+                null
+            }
+            val w = metrics?.widthPixels?.takeIf { it > 0 } ?: surfaceWidth
+            val h = metrics?.heightPixels?.takeIf { it > 0 } ?: surfaceHeight
+            val aspect = minOf(w, h).toFloat() / maxOf(w, h).toFloat().coerceAtLeast(1f)
             return if (aspect >= 0.72f) {
                 ScreenPosture.EXPANDED_MAIN
             } else {

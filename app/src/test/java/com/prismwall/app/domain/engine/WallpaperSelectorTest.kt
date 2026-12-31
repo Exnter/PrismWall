@@ -49,15 +49,39 @@ class WallpaperSelectorTest {
     }
 
     @Test
-    fun randomSelection_neverRepeatsCurrentAndPrefersLeastPlayed() {
+    fun randomSelection_neverRepeatsCurrentAndDoesNotStarveHigherPlayCountVideos() {
         val items = listOf(
-            sampleItem(1, playCount = 3),
-            sampleItem(2, playCount = 3, type = MediaType.VIDEO),
-            sampleItem(3, playCount = 0, type = MediaType.VIDEO)
+            sampleItem(1, playCount = 0, type = MediaType.IMAGE),
+            sampleItem(2, playCount = 0, type = MediaType.IMAGE),
+            sampleItem(3, playCount = 10, type = MediaType.VIDEO)
         )
-        val picked = WallpaperSelector.selectNext(items, currentItemId = 1L, randomOrder = true, random = Random(123))
-        assertNotEquals(1L, picked?.id)
-        assertEquals(3L, picked?.id)
+        val rng = Random(42)
+        val pickedIds = (1..30).mapNotNull {
+            WallpaperSelector.selectNext(items, currentItemId = 1L, randomOrder = true, random = rng)?.id
+        }.toSet()
+
+        assertEquals(setOf(2L, 3L), pickedIds)
+    }
+
+    @Test
+    fun randomSelection_avoidsRecentWindowWhenPoolIsLargeEnough() {
+        val items = (1L..10L).map { id ->
+            sampleItem(id, type = if (id <= 3L) MediaType.VIDEO else MediaType.IMAGE)
+        }
+        val recent = listOf(10L, 9L, 8L)
+        val rng = Random(7)
+        repeat(20) {
+            val picked = WallpaperSelector.selectNext(
+                candidates = items,
+                currentItemId = 10L,
+                randomOrder = true,
+                recentItemIds = recent,
+                random = rng
+            )
+            assertNotNull(picked)
+            assertNotEquals(10L, picked!!.id)
+            assertNotEquals(9L, picked.id)
+        }
     }
 
     @Test
