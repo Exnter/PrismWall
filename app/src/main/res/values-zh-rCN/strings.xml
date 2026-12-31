@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PrismWall</string>
+    <string name="default_album_name">默认相册</string>
+    <string name="wallpaper_description">支持图片、动图与视频的灵活壁纸轮换引擎，支持多相册、定时/解锁/双击触发与条件规则。</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">概览</string>
+    <string name="nav_albums">相册</string>
+    <string name="nav_rules">规则</string>
+    <string name="nav_settings">设置</string>
+
+    <!-- Common Actions -->
+    <string name="action_next_wallpaper">下一张壁纸</string>
+    <string name="action_next_short">下一张</string>
+    <string name="action_previous_wallpaper">上一张</string>
+    <string name="action_pause_resume">暂停 / 继续</string>
+    <string name="action_pause_short">暂停</string>
+    <string name="action_pause">暂停轮换</string>
+    <string name="action_resume">继续轮换</string>
+    <string name="action_next_album">下一个相册</string>
+    <string name="action_open_current">打开当前文件</string>
+    <string name="action_open_app">打开 PrismWall</string>
+    <string name="action_set_wallpaper">设为壁纸</string>
+    <string name="action_apply_static">应用静态壁纸</string>
+    <string name="action_save">保存</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_delete">删除</string>
+    <string name="action_rename">重命名</string>
+    <string name="action_add">添加</string>
+    <string name="action_edit">编辑</string>
+    <string name="action_close">关闭</string>
+    <string name="action_confirm">确定</string>
+    <string name="action_scan_now">扫描文件夹</string>
+    <string name="action_enable_live_wallpaper">启用动态壁纸</string>
+
+    <!-- Dashboard -->
+    <string name="live_wallpaper_inactive_title">动态壁纸尚未启用</string>
+    <string name="live_wallpaper_inactive_body">将 PrismWall 设为系统动态壁纸，即可流畅轮换图片与视频壁纸。</string>
+    <string name="no_wallpaper_set">尚未设置壁纸</string>
+    <string name="no_albums_hint">创建相册并添加图片或视频，即可开始轮换。</string>
+    <string name="status_paused">已暂停轮换</string>
+    <string name="status_active">轮换运行中</string>
+    <string name="status_active_rule">生效规则：%1$s</string>
+    <string name="status_album">所属相册：%1$s</string>
+    <string name="status_active_albums_count">已启用 %1$d 个相册</string>
+    <string name="status_total_items">共 %1$d 项（%2$d 张图片，%3$d 个视频）</string>
+    <string name="status_video">视频</string>
+    <string name="status_image">图片</string>
+    <string name="status_animated">动图</string>
+    <string name="quick_albums">相册切换</string>
+
+    <!-- Albums -->
+    <string name="albums_title">相册</string>
+    <string name="album_create">新建相册</string>
+    <string name="album_name_label">相册名称</string>
+    <string name="album_rename_title">重命名相册</string>
+    <string name="album_delete_title">删除相册</string>
+    <string name="album_delete_confirm">确定从 PrismWall 中移除相册“%1$s”（共 %2$d 项）吗？设备上的原始文件不会被删除。</string>
+    <string name="album_empty_hint">添加图片、视频，或关联本地文件夹自动同步。</string>
+    <string name="album_add_media">添加图片 / 视频</string>
+    <string name="album_add_folder">关联文件夹</string>
+    <string name="album_linked_folders">已关联文件夹（%1$d）</string>
+    <string name="album_filter_all">全部</string>
+    <string name="album_filter_images">图片</string>
+    <string name="album_filter_videos">视频</string>
+    <string name="album_screen_target">适用屏幕</string>
+    <string name="screen_target_all">全部屏幕</string>
+    <string name="screen_target_cover">仅外屏</string>
+    <string name="screen_target_main">仅内屏</string>
+    <string name="screen_badge_cover">外屏</string>
+    <string name="screen_badge_main">内屏</string>
+    <string name="scan_result">新增 %1$d 项，移除 %2$d 项</string>
+    <string name="added_items_count">已添加 %1$d 项</string>
+    <string name="deleted_items_count">已移除 %1$d 项</string>
+    <string name="select_all">全选</string>
+    <string name="selected_count">已选 %1$d 项</string>
+    <string name="delete_selected_confirm">确定从此相册中移除选中的 %1$d 项吗？</string>
+
+    <!-- Media Inspector / Crop / Video Trim -->
+    <string name="media_details">壁纸选项</string>
+    <string name="media_set_now">立即设为当前壁纸</string>
+    <string name="media_open_external">用其他应用打开</string>
+    <string name="media_crop_copy">裁剪画面</string>
+    <string name="crop_tab_cover">外屏裁剪</string>
+    <string name="crop_tab_main">内屏裁剪</string>
+    <string name="crop_zoom">缩放（%1$.1fx）</string>
+    <string name="crop_reset">重置</string>
+    <string name="crop_hint">拖动取景框调整画面位置</string>
+    <string name="crop_applied">裁剪设置已保存</string>
+    <string name="media_trim_start">裁剪起点（秒）</string>
+    <string name="media_trim_end">裁剪终点（秒）</string>
+    <string name="media_speed_override">单独播放倍速</string>
+    <string name="media_scale_override">单独缩放模式</string>
+    <string name="media_use_global">跟随全局设置</string>
+    <string name="crop_title">裁剪图片</string>
+    <string name="crop_save_to_album">保存副本到相册</string>
+    <string name="crop_saved">已保存裁剪副本</string>
+    <string name="crop_failed">无法保存裁剪图片</string>
+    <string name="apply_static_home">主屏幕</string>
+    <string name="apply_static_lock">锁屏</string>
+    <string name="apply_static_both">主屏和锁屏</string>
+    <string name="static_applied">静态壁纸已应用</string>
+
+    <!-- Rules -->
+    <string name="rules_title">条件规则</string>
+    <string name="rule_add">新建规则</string>
+    <string name="rule_edit">编辑规则</string>
+    <string name="rule_delete_confirm">确定删除规则“%1$s”吗？</string>
+    <string name="rules_empty_hint">按时间段、地理位置、折叠屏形态或深色模式自动切换指定相册。</string>
+    <string name="rule_name_label">规则名称</string>
+    <string name="rule_type_label">触发条件</string>
+    <string name="rule_type_time">时间段</string>
+    <string name="rule_type_location">地理位置</string>
+    <string name="rule_type_posture">屏幕形态</string>
+    <string name="rule_type_dark_mode">系统主题</string>
+    <string name="rule_target_album">切换到相册</string>
+    <string name="rule_days">重复周期</string>
+    <string name="rule_days_everyday">每天</string>
+    <string name="rule_days_weekdays">工作日</string>
+    <string name="rule_days_weekends">周末</string>
+    <string name="rule_start_time">开始时间</string>
+    <string name="rule_end_time">结束时间</string>
+    <string name="rule_latitude">纬度</string>
+    <string name="rule_longitude">经度</string>
+    <string name="rule_radius">生效半径（%1$d 米）</string>
+    <string name="rule_use_current_location">获取当前位置</string>
+    <string name="rule_location_permission_needed">需要位置权限才能使地理围栏规则生效。</string>
+    <string name="rule_posture_cover">折叠外屏 / 竖屏</string>
+    <string name="rule_posture_main">展开内屏 / 宽屏</string>
+    <string name="rule_theme_dark">深色模式</string>
+    <string name="rule_theme_light">浅色模式</string>
+    <string name="rule_active_badge">生效中</string>
+
+    <!-- Settings -->
+    <string name="settings_title">设置</string>
+    <string name="section_rotation">轮换与触发</string>
+    <string name="section_display">显示与画质</string>
+    <string name="section_video">视频壁纸引擎</string>
+    <string name="section_folders">文件夹同步</string>
+    <string name="section_system">系统与自动化</string>
+
+    <string name="pref_interval_enable">定时自动更换</string>
+    <string name="pref_interval_every">更换间隔</string>
+    <string name="unit_minutes">分钟</string>
+    <string name="unit_hours">小时</string>
+    <string name="unit_days">天</string>
+    <string name="pref_change_on_unlock">解锁锁屏时更换壁纸</string>
+    <string name="pref_double_tap">主屏幕双击时更换壁纸</string>
+    <string name="pref_random_order">随机壁纸顺序</string>
+    <string name="pref_sync_lockscreen">同步更新静态锁屏壁纸</string>
+
+    <string name="pref_scale_mode">画面适配方式</string>
+    <string name="scale_fill">填充（居中裁剪）</string>
+    <string name="scale_fit">适应（完整显示）</string>
+    <string name="scale_fit_blur">适应并模糊填充背景</string>
+    <string name="scale_stretch">拉伸填满</string>
+    <string name="scale_original">原始居中</string>
+    <string name="pref_parallax">桌面滑动视差滚动</string>
+    <string name="pref_force_portrait">强制竖屏适配</string>
+    <string name="pref_transition_ms">切换淡入淡出（%1$d 毫秒）</string>
+    <string name="pref_darken">壁纸变暗遮罩（%1$d%%）</string>
+    <string name="pref_brightness">亮度调节（%1$+.0f%%）</string>
+    <string name="pref_saturation">饱和度（%1$d%%）</string>
+    <string name="pref_hue">色相偏移（%1$+.0f°）</string>
+    <string name="pref_blur">背景模糊（%1$d%%）</string>
+    <string name="pref_reset_visuals">重置画质调整</string>
+
+    <string name="pref_video_mute">静音播放视频</string>
+    <string name="pref_video_volume">视频音量（%1$d%%）</string>
+    <string name="pref_video_speed">默认播放速度（%1$.2fx）</string>
+    <string name="pref_video_loop_mode">视频播放完成后</string>
+    <string name="loop_infinite">持续循环播放</string>
+    <string name="loop_advance">循环指定次数后切换下一张</string>
+    <string name="pref_video_loop_count">切换前循环次数（%1$d 次）</string>
+    <string name="pref_pause_power_saver">省电模式时定格视频画面</string>
+    <string name="pref_video_monet">根据视频画面更新 Material You 取色</string>
+
+    <string name="pref_auto_rescan">自动重新扫描关联文件夹</string>
+    <string name="pref_auto_rescan_hours">每 %1$d 小时扫描一次</string>
+
+    <string name="pref_battery_optimization">关闭电池优化限制</string>
+    <string name="pref_battery_optimized_desc">建议关闭电池优化，确保定时切换与视频引擎在后台稳定运行。</string>
+    <string name="pref_battery_unrestricted">电池使用已设为不受限制</string>
+    <string name="pref_automation_intents">外部自动化广播接口</string>
+    <string name="automation_dialog_body">可通过三星“模式与日常程序”、Tasker 或 MacroDroid 发送以下广播控制壁纸：\n\n• com.prismwall.app.action.NEXT\n• com.prismwall.app.action.PREVIOUS\n• com.prismwall.app.action.PAUSE_RESUME\n• com.prismwall.app.action.NEXT_ALBUM\n• com.prismwall.app.action.SWITCH_ALBUM（附加参数：album_name）</string>
+
+    <!-- Integrations -->
+    <string name="qs_tile_label">下一张壁纸</string>
+    <string name="widget_name">PrismWall 快捷控制</string>
+    <string name="widget_description">一键切换下一张壁纸、暂停轮换或切换相册。</string>
+    <string name="widget_config_title">配置桌面小组件</string>
+    <string name="widget_action_label">点击动作</string>
+    <string name="widget_text_label">显示文字</string>
+    <string name="widget_show_bg">显示深色胶囊背景</string>
+    <string name="widget_text_color">文字颜色</string>
+    <string name="shortcut_label">PrismWall 快捷方式</string>
+    <string name="share_add_to_album">添加到 PrismWall 相册</string>
+    <string name="share_no_media">未检测到可用的图片或视频文件</string>
+    <string name="error_no_live_picker">当前系统未找到动态壁纸设置入口。</string>
+    <string name="error_no_viewer">设备上没有可打开该文件的应用。</string>
+    <string name="error_file_unreadable">无法读取该文件。</string>
+    <string name="toast_paused">已暂停壁纸轮换</string>
+    <string name="toast_resumed">已恢复壁纸轮换</string>
+    <string name="toast_switched_album">已切换到相册：%1$s</string>
+</resources>

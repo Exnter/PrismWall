@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PrismWall</string>
+    <string name="default_album_name">Default</string>
+    <string name="wallpaper_description">Flexible live wallpaper rotator for images, GIFs, and videos with albums, triggers, and rules.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_albums">Albums</string>
+    <string name="nav_rules">Rules</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common Actions -->
+    <string name="action_next_wallpaper">Next wallpaper</string>
+    <string name="action_next_short">Next</string>
+    <string name="action_previous_wallpaper">Previous</string>
+    <string name="action_pause_resume">Pause / Resume</string>
+    <string name="action_pause_short">Pause</string>
+    <string name="action_pause">Pause rotation</string>
+    <string name="action_resume">Resume rotation</string>
+    <string name="action_next_album">Next album</string>
+    <string name="action_open_current">Open current file</string>
+    <string name="action_open_app">Open PrismWall</string>
+    <string name="action_set_wallpaper">Set as wallpaper</string>
+    <string name="action_apply_static">Apply static wallpaper</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_add">Add</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_close">Close</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_scan_now">Scan folders</string>
+    <string name="action_enable_live_wallpaper">Enable live wallpaper</string>
+
+    <!-- Dashboard -->
+    <string name="live_wallpaper_inactive_title">Live wallpaper is not active</string>
+    <string name="live_wallpaper_inactive_body">Enable PrismWall as your live wallpaper to rotate images and play videos smoothly.</string>
+    <string name="no_wallpaper_set">No wallpaper active</string>
+    <string name="no_albums_hint">Create an album and add images or videos to start rotating.</string>
+    <string name="status_paused">Rotation paused</string>
+    <string name="status_active">Rotation active</string>
+    <string name="status_active_rule">Rule: %1$s</string>
+    <string name="status_album">Album: %1$s</string>
+    <string name="status_active_albums_count">%1$d active albums</string>
+    <string name="status_total_items">%1$d items (%2$d images, %3$d videos)</string>
+    <string name="status_video">Video</string>
+    <string name="status_image">Image</string>
+    <string name="status_animated">Animated</string>
+    <string name="quick_albums">Albums</string>
+
+    <!-- Albums -->
+    <string name="albums_title">Albums</string>
+    <string name="album_create">New album</string>
+    <string name="album_name_label">Album name</string>
+    <string name="album_rename_title">Rename album</string>
+    <string name="album_delete_title">Delete album</string>
+    <string name="album_delete_confirm">Remove "%1$s" (%2$d items) from PrismWall? Original files on your device stay untouched.</string>
+    <string name="album_empty_hint">Add images, videos, or link a folder to sync automatically.</string>
+    <string name="album_add_media">Add media</string>
+    <string name="album_add_folder">Add folder</string>
+    <string name="album_linked_folders">Linked folders (%1$d)</string>
+    <string name="album_filter_all">All</string>
+    <string name="album_filter_images">Images</string>
+    <string name="album_filter_videos">Videos</string>
+    <string name="album_screen_target">Target screen</string>
+    <string name="screen_target_all">All screens</string>
+    <string name="screen_target_cover">Cover only</string>
+    <string name="screen_target_main">Inner only</string>
+    <string name="screen_badge_cover">Cover</string>
+    <string name="screen_badge_main">Inner</string>
+    <string name="scan_result">%1$d added, %2$d removed</string>
+    <string name="added_items_count">%1$d items added</string>
+    <string name="deleted_items_count">%1$d items removed</string>
+    <string name="select_all">Select all</string>
+    <string name="selected_count">%1$d selected</string>
+    <string name="delete_selected_confirm">Remove %1$d selected items from this album?</string>
+
+    <!-- Media Inspector / Crop / Video Trim -->
+    <string name="media_details">Media options</string>
+    <string name="media_set_now">Use now</string>
+    <string name="media_open_external">Open externally</string>
+    <string name="media_crop_copy">Crop &amp; framing</string>
+    <string name="crop_tab_cover">Cover screen</string>
+    <string name="crop_tab_main">Inner screen</string>
+    <string name="crop_zoom">Zoom (%1$.1fx)</string>
+    <string name="crop_reset">Reset</string>
+    <string name="crop_hint">Drag frame to adjust visible area</string>
+    <string name="crop_applied">Framing saved</string>
+    <string name="media_trim_start">Trim start (sec)</string>
+    <string name="media_trim_end">Trim end (sec)</string>
+    <string name="media_speed_override">Playback speed</string>
+    <string name="media_scale_override">Scale mode override</string>
+    <string name="media_use_global">Use global setting</string>
+    <string name="crop_title">Crop image</string>
+    <string name="crop_save_to_album">Save copy to album</string>
+    <string name="crop_saved">Cropped copy added</string>
+    <string name="crop_failed">Could not save cropped image</string>
+    <string name="apply_static_home">Home screen</string>
+    <string name="apply_static_lock">Lock screen</string>
+    <string name="apply_static_both">Both screens</string>
+    <string name="static_applied">Static wallpaper applied</string>
+
+    <!-- Rules -->
+    <string name="rules_title">Rules</string>
+    <string name="rule_add">Add rule</string>
+    <string name="rule_edit">Edit rule</string>
+    <string name="rule_delete_confirm">Delete rule "%1$s"?</string>
+    <string name="rules_empty_hint">Create time, location, screen posture, or dark mode rules to switch albums automatically.</string>
+    <string name="rule_name_label">Rule name</string>
+    <string name="rule_type_label">Condition</string>
+    <string name="rule_type_time">Time schedule</string>
+    <string name="rule_type_location">Location</string>
+    <string name="rule_type_posture">Screen posture</string>
+    <string name="rule_type_dark_mode">System theme</string>
+    <string name="rule_target_album">Switch to album</string>
+    <string name="rule_days">Days</string>
+    <string name="rule_days_everyday">Every day</string>
+    <string name="rule_days_weekdays">Weekdays</string>
+    <string name="rule_days_weekends">Weekends</string>
+    <string name="rule_start_time">Start</string>
+    <string name="rule_end_time">End</string>
+    <string name="rule_latitude">Latitude</string>
+    <string name="rule_longitude">Longitude</string>
+    <string name="rule_radius">Radius (%1$d m)</string>
+    <string name="rule_use_current_location">Use current location</string>
+    <string name="rule_location_permission_needed">Grant location permission to use location rules.</string>
+    <string name="rule_posture_cover">Folded / Portrait</string>
+    <string name="rule_posture_main">Unfolded / Wide</string>
+    <string name="rule_theme_dark">Dark mode</string>
+    <string name="rule_theme_light">Light mode</string>
+    <string name="rule_active_badge">Active</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="section_rotation">Rotation &amp; Triggers</string>
+    <string name="section_display">Display &amp; Visuals</string>
+    <string name="section_video">Video Engine</string>
+    <string name="section_folders">Folder Sync</string>
+    <string name="section_system">System &amp; Automation</string>
+
+    <string name="pref_interval_enable">Scheduled rotation</string>
+    <string name="pref_interval_every">Change every</string>
+    <string name="unit_minutes">Minutes</string>
+    <string name="unit_hours">Hours</string>
+    <string name="unit_days">Days</string>
+    <string name="pref_change_on_unlock">Change on unlock</string>
+    <string name="pref_double_tap">Change on home double-tap</string>
+    <string name="pref_random_order">Random order</string>
+    <string name="pref_sync_lockscreen">Sync static lock screen</string>
+
+    <string name="pref_scale_mode">Scaling mode</string>
+    <string name="scale_fill">Fill (center crop)</string>
+    <string name="scale_fit">Fit (letterbox)</string>
+    <string name="scale_fit_blur">Fit with ambient blur</string>
+    <string name="scale_stretch">Stretch</string>
+    <string name="scale_original">Original center</string>
+    <string name="pref_parallax">Home screen scrolling</string>
+    <string name="pref_force_portrait">Force portrait orientation</string>
+    <string name="pref_transition_ms">Transition duration (%1$d ms)</string>
+    <string name="pref_darken">Darken overlay (%1$d%%)</string>
+    <string name="pref_brightness">Brightness (%1$+.0f%%)</string>
+    <string name="pref_saturation">Saturation (%1$d%%)</string>
+    <string name="pref_hue">Hue (%1$+.0f°)</string>
+    <string name="pref_blur">Blur (%1$d%%)</string>
+    <string name="pref_reset_visuals">Reset visual adjustments</string>
+
+    <string name="pref_video_mute">Mute video audio</string>
+    <string name="pref_video_volume">Video volume (%1$d%%)</string>
+    <string name="pref_video_speed">Playback speed (%1$.2fx)</string>
+    <string name="pref_video_loop_mode">When video finishes</string>
+    <string name="loop_infinite">Loop continuously</string>
+    <string name="loop_advance">Advance after loops</string>
+    <string name="pref_video_loop_count">Loops before next (%1$d)</string>
+    <string name="pref_pause_power_saver">Freeze video on Battery Saver</string>
+    <string name="pref_video_monet">Update Material You colors for videos</string>
+
+    <string name="pref_auto_rescan">Auto-rescan linked folders</string>
+    <string name="pref_auto_rescan_hours">Rescan every %1$d hours</string>
+
+    <string name="pref_battery_optimization">Disable battery optimization</string>
+    <string name="pref_battery_optimized_desc">Recommended for reliable scheduled switching and smooth video playback.</string>
+    <string name="pref_battery_unrestricted">Battery usage is unrestricted</string>
+    <string name="pref_automation_intents">Automation broadcast intents</string>
+    <string name="automation_dialog_body">Trigger PrismWall from Tasker, MacroDroid, or Modes &amp; Routines using broadcast intents:\n\n• com.prismwall.app.action.NEXT\n• com.prismwall.app.action.PREVIOUS\n• com.prismwall.app.action.PAUSE_RESUME\n• com.prismwall.app.action.NEXT_ALBUM\n• com.prismwall.app.action.SWITCH_ALBUM (extra: album_name)</string>
+
+    <!-- Integrations -->
+    <string name="qs_tile_label">Next Wallpaper</string>
+    <string name="widget_name">PrismWall Control</string>
+    <string name="widget_description">Trigger next wallpaper, pause rotation, or switch album.</string>
+    <string name="widget_config_title">Configure widget</string>
+    <string name="widget_action_label">Tap action</string>
+    <string name="widget_text_label">Label text</string>
+    <string name="widget_show_bg">Show dark pill background</string>
+    <string name="widget_text_color">Text color</string>
+    <string name="shortcut_label">PrismWall Shortcut</string>
+    <string name="share_add_to_album">Add to PrismWall album</string>
+    <string name="share_no_media">No readable image or video found</string>
+    <string name="error_no_live_picker">Live wallpaper settings not found on this device.</string>
+    <string name="error_no_viewer">No app found to open this file.</string>
+    <string name="error_file_unreadable">File could not be opened.</string>
+    <string name="toast_paused">Rotation paused</string>
+    <string name="toast_resumed">Rotation resumed</string>
+    <string name="toast_switched_album">Switched to %1$s</string>
+</resources>

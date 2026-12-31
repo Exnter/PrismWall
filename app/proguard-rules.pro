@@ -1,0 +1,3 @@
+-keep class com.prismwall.app.data.local.** { *; }
+-keep class androidx.media3.** { *; }
+-dontwarn androidx.media3.**

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_next"
+        android:shortcutId="next_wallpaper"
+        android:shortcutLongLabel="@string/action_next_wallpaper"
+        android:shortcutShortLabel="@string/action_next_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.prismwall.app.integration.ShortcutActivity"
+            android:targetPackage="com.prismwall.app">
+            <extra
+                android:name="action_type"
+                android:value="NEXT" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_pause"
+        android:shortcutId="pause_resume"
+        android:shortcutLongLabel="@string/action_pause_resume"
+        android:shortcutShortLabel="@string/action_pause_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.prismwall.app.integration.ShortcutActivity"
+            android:targetPackage="com.prismwall.app">
+            <extra
+                android:name="action_type"
+                android:value="PAUSE_RESUME" />
+        </intent>
+    </shortcut>
+</shortcuts>
